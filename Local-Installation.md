@@ -1,5 +1,3 @@
-# Local Installation
-
 This page provides instructions for setting up the Virtual FTMW Spectrometer (FTMW-SIS) locally on your machine. You will need to install Node.js, Python, and Git to proceed. Note that access to both the frontend and backend repositories is restricted to authorized users.
 
 ## Prerequisites
