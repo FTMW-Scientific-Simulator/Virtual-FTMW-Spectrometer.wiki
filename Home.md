@@ -1,4 +1,4 @@
-**Welcome to the Virtual-FTMW-Spectrometer wiki!**
+### Welcome to the Virtual-FTMW-Spectrometer wiki!
 
 ***
 
