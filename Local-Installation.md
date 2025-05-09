@@ -45,7 +45,7 @@ Ensure the following tools are installed before proceeding. Depending on your se
    `pip install -r requirements.txt`
 
 3. Run the backend:  
-   `python main.py`
+   `python app.py`
 
 ## Access the Application
 
