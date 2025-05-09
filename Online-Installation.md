@@ -1,5 +1,3 @@
-# Online Installation
-
 The following guide was tested and verified on 8th May 2025. Operating systems, toolkits, libraries, dependencies, and conventions change constantly. While the processes below will likely be similar in the future, things will inevitably change. Unlike the local setup, nearly all these factors rely on the services, pricing, and policies of third-party providers, which are out of Raston Labs' control.
 
 ## Prerequisites
