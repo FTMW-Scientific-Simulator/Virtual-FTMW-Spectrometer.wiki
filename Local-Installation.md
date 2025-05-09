@@ -53,6 +53,6 @@ Once both the frontend and backend are running, open your web browser and naviga
 
 ### Troubleshooting Tips
 
-- Ensure both the frontend (`npm start`) and backend (`python main.py`) are running in separate terminal windows.
+- Ensure both the frontend (`npm start`) and backend (`python app.py`) are running in separate terminal windows.
 - If `http://localhost:3000` doesn’t load, check for port conflicts. The backend may use a port like 5000 by default; ensure it doesn’t conflict with other applications.
 - If you encounter dependency errors, verify that Node.js (v14+) and Python (v3.8+) are correctly installed and accessible in your terminal.
